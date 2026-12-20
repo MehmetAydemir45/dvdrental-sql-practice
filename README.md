@@ -122,9 +122,8 @@ WHERE first_name LIKE '____';
 -- Q14: List films with "love" anywhere in the title, case-insensitive.
 -- TR: Başlığında "love" geçen filmleri harf duyarlılığı olmadan listeleyin.
 
-	SELECT  title FROM film
-	where title ILIKE '%love%';
-
+SELECT  title FROM film
+where title ILIKE '%love%';
 
 -- Q15: List rentals where return_date is NULL (not returned yet).
 -- TR: return_date'i NULL olan (henüz iade edilmemiş) kiralamaları listeleyin.
